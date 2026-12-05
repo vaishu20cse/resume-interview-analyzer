@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-APP.onrender.com/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://resume-interview-analyzer-guys.onrender.com/api/:path*" }
   ]
 }
